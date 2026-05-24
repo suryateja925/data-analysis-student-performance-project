@@ -1,0 +1,20 @@
+Student Performance Analysis - Insights Summary
+
+Total students analyzed: 1000
+Overall average score: 67.77
+Overall pass rate: 89.70%
+
+Subject averages:
+- reading score: 69.17
+- writing score: 68.05
+- math score: 66.09
+
+Highest average subject: reading score (69.17)
+Best parental education group: master's degree (73.60)
+Best test preparation group: completed (72.67)
+Best lunch group: standard (70.84)
+
+Recommendations:
+- Encourage students to complete test preparation courses.
+- Investigate support programs for students with lower average performance.
+- Use average score and pass status to identify students who may need academic help.
